@@ -1,7 +1,9 @@
 # 개요
 
 ### 기준 문서
-HTML 5.1 (W3C Recommendation, 1 November 2016):[Spec](https://www.w3.org/TR/html51/), [Github](https://github.com/w3c/html/tree/html5.1)
+HTML 5.1 (W3C Recommendation, 1 November 2016)
+* [Spec](https://www.w3.org/TR/html51/)
+* [Github](https://github.com/w3c/html/tree/html5.1)
 
 ### 참고 자료
 * W3C 문서 번역본
