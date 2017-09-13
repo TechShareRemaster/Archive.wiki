@@ -32,3 +32,6 @@ HTML 5.1 (W3C Recommendation, 1 November 2016)
   * How to Read W3C Specs, _J. David Eisenberg_: [원문](https://alistapart.com/article/readspec), [번역본](http://serisepomme.tistory.com/entry/W3C-%EC%8A%A4%ED%8E%99-%EB%AC%B8%EC%84%9C-%EC%9D%BD%EB%8A%94-%EB%B2%95)
   * [How to Read W3C Specs, _ourmaninjapan_](https://www.slideshare.net/ourmaninjapan/how-toreadspecs?ref=http://wit.nts-corp.com/2014/04/14/1278)
   * [HTML 5.1 정리 / HTML 5.2 미리보기, _김태형_](http://wit.nts-corp.com/2017/03/02/4338)
+
+### 2017.09.21 스터디 회고
+  * 근후 : 그 동안 프론트엔트를 공부했다고는 하지만 원리에 대해서는 부족하다는 것을 많이 느꼈음. 앞으로 이 스터디를 진행하면서 부족한 것들을 많이 보충할 것으로 기대됨.
