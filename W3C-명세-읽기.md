@@ -6,9 +6,9 @@
 ### 스터디 방식
 * ~~격주~~ **매주 화요일 저녁 8시** 오프라인 모임
   * 9월 12일
-    * 1. Introduction ~ 2. Common Infrastructure
+    * 범위: 1. Introduction ~ 2. Common Infrastructure
   * 9월 19일
-    * 3. Semantics, structure, and APIs of HTML documents ~ 4. The elements of HTML (4.4 Grouping Content)
+    * 범위: 3. Semantics, structure, and APIs of HTML documents ~ 4. The elements of HTML (4.4 Grouping Content)
   * 9월 26일
   * 10월 10일
   * 10월 17일
