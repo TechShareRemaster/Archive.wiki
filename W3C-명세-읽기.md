@@ -8,8 +8,9 @@
   * 9월 12일
     * 범위: 1. Introduction ~ 2. Common Infrastructure
   * 9월 19일
-    * 범위: 3. Semantics, structure, and APIs of HTML documents ~ 4. The elements of HTML (4.4 Grouping Content)
+    * 범위: 3. Semantics, structure, and APIs of HTML documents
   * 9월 26일
+    * 범위: 4. The elements of HTML (~4.7 Embedded Content)
   * 10월 10일
   * 10월 17일
   * 10월 24일
@@ -35,5 +36,30 @@ HTML 5.1 (W3C Recommendation, 1 November 2016)
   * [How to Read W3C Specs, _ourmaninjapan_](https://www.slideshare.net/ourmaninjapan/how-toreadspecs?ref=http://wit.nts-corp.com/2014/04/14/1278)
   * [HTML 5.1 정리 / HTML 5.2 미리보기, _김태형_](http://wit.nts-corp.com/2017/03/02/4338)
 
-### 2017.09.21 스터디 회고
+### 2017.09.12 화 1회차
+* 회고
   * 근후 : 그 동안 프론트엔트를 공부했다고는 하지만 원리에 대해서는 부족하다는 것을 많이 느꼈음. 앞으로 이 스터디를 진행하면서 부족한 것들을 많이 보충할 것으로 기대됨.
+
+### 2017.09.20 수 2회차
+* 내용
+  * 이번 챕터는 콘솔로 확인할 수 있는 것들이 대부분이어서 비교적 수월했다.
+  * document 자체가 api로 생성될 수 있다는 생각을 못했는데 새로웠다.
+  * 쿠키
+    * 쿠키에 대한 경로 제한은 사이트의 어느 부분으로 어떤 쿠키가 전송되는지를 관리하는데 도움이 되는 도구일 뿐이고, 어떤 방식으로든 보안 기능이 아니다.
+    * 쿠키 속성은 잠금 매커니즘이 없기 때문에 getter와 setter가 동기적으로 공유된 상태에 접근한다!😮
+  * lastModified 속성은 사용자의 로컬 표준 시간대에 따른 마지막 수정 일시를 반환하고 마지막 수정 날짜를 알 수 없다면 현재 시간이 대신 반환된다.
+  * 의미론
+    * main 요소를 사용한 적이 없다. 음성 인식 도구에서 활용할 수 있다니 눈여겨 봐야겠다.
+    * 섹션화(Sectioning) 콘텐트: `제목(heading)과 바닥글(footer)들의 범위를 정의하는 콘텐트` 
+    * 삽입(Embedded)콘텐트: `HTML 네임스페이스와 다른 네임스페이스이고 콘텐트를 전달하지만 메타데이터는 전달하지 않는 요소`, 폴백 콘텐트를 가질 수 있다.
+    * 스크립트 지원 요소: `script`와 `tempalte`. 이런 게 별개로 정의되어 있어서 신기. `template`도 여기에 포함되는 게 신기.
+    * 투명(transparent) 콘텐트 모델
+      * 이해하기 어려웠다 😭
+      * a: 태그 사이에 끼어 있는 태그 && 앞 뒤 태그 사이에 상속 관계가 형성되지 않는 경우
+      * b: 부모의 콘텐트 모델에 영향을 받는 특정 태그
+      * 4장에서 transparent로 정의된 요소들을 보면서 확인/얘기해 보자..
+  * `title 속성(attribute)에 의존하는 것은 많은 유저 에이전트들이 이 명세에 의해 요구된 대로 접근 가능한 방법으로 속성을 노출하지 않기 때문에 (예를 들어, 현대의 폰이나 태블릿을 가진 사람들 같이, 키보드만 사용하는 유저와 터치만 사용하는 유저들을 배제하고, 툴팁이 나타나도록 하기 위해 마우스 같은 포인팅 디바이스를 요구하는 것) 현재 지양됩니다.`
+  * 다국어 지원 시 translate 속성을 활용할 수 있을까? -> _상훈 다국어 사이트 제작 후 경험담 공유하기_
+  * dataset: map 형태로 dom api에서 정의되고, camelCase 처리까지 되는 것 신기! jQuery에서 해주는 건 줄 알았다.
+  * ARIA: `Web Accessibility Initiative – Accessible Rich Internet Applications`
+    * 접근성 테스트 실제로 해 보고 싶다 -> _규진 세팅해 오기_
