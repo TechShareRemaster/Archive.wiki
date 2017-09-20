@@ -62,3 +62,5 @@ HTML 5.1 (W3C Recommendation, 1 November 2016)
   * dataset: map 형태로 dom api에서 정의되고, camelCase 처리까지 되는 것 신기! jQuery에서 해주는 건 줄 알았다.
   * ARIA: `Web Accessibility Initiative – Accessible Rich Internet Applications`
     * 접근성 테스트 실제로 해 보고 싶다 -> _규진 세팅해 오기_
+* 회고
+  * 규진: 있는 줄도 몰랐던 속성들뿐만 아니라 알고 있던 속성들도 확실한 정의를 접함으로써 얻는 게 많은 것 같다. 오늘 분량의 뒷부분을 제대로 못 읽어서 아쉽다. 두 달 내에 전체를 못 마치더라도 천천히 꼼꼼히 읽기로 한 건 참 잘한 듯.. 마음의 짐이 덜어졌다.
