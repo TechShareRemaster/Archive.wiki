@@ -7,7 +7,7 @@
 * ~~격주~~ **매주 화요일 저녁 8시** 오프라인 모임
   * 9월 12일
     * 범위: 1. Introduction ~ 2. Common Infrastructure
-  * 9월 19일
+  * 9월 ~~19~~ 20일 
     * 범위: 3. Semantics, structure, and APIs of HTML documents
   * 9월 26일
     * 범위: 4. The elements of HTML (~4.7 Embedded Content)
