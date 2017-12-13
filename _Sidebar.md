@@ -1,4 +1,4 @@
-* [2017.11 ~ 2017.12 프로젝트] (https://github.com/TechShareRemaster/Archive/wiki/2017%EB%85%84-11%EC%9B%94-~-12%EC%9B%94-%EA%B8%B0%EA%B0%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
+* [2017.11 ~ 2017.12 프로젝트](https://github.com/TechShareRemaster/Archive/wiki/2017%EB%85%84-11%EC%9B%94-~-12%EC%9B%94-%EA%B8%B0%EA%B0%84-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
 * [워밍업 프로젝트](https://github.com/TechShareRemaster/Archive/wiki/%EC%9B%8C%EB%B0%8D%EC%97%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)(2017.08~10)
   * [W3C 명세 읽기](https://github.com/TechShareRemaster/Archive/wiki/W3C-%EB%AA%85%EC%84%B8-%EC%9D%BD%EA%B8%B0)
   * [머신러닝 기초학습](https://github.com/TechShareRemaster/Archive/wiki/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EA%B8%B0%EC%B4%88%ED%95%99%EC%8A%B5)
